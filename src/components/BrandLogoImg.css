@@ -1,0 +1,62 @@
+.brand-logo-img {
+  display: block;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.brand-logo-img--sm {
+  width: 32px;
+  height: 32px;
+}
+
+.brand-logo-img--md {
+  width: 48px;
+  height: 48px;
+}
+
+.brand-logo-img--lg {
+  width: 64px;
+  height: 64px;
+}
+
+.brand-logo-img--xl {
+  width: 80px;
+  height: 80px;
+}
+
+.brand-logo-fallback {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--accent-dim);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.brand-logo-fallback--sm {
+  width: 32px;
+  height: 32px;
+  font-size: 0.65rem;
+}
+
+.brand-logo-fallback--md {
+  width: 48px;
+  height: 48px;
+  font-size: 0.75rem;
+}
+
+.brand-logo-fallback--lg {
+  width: 64px;
+  height: 64px;
+  font-size: 0.85rem;
+}
+
+.brand-logo-fallback--xl {
+  width: 80px;
+  height: 80px;
+  font-size: 1rem;
+}
